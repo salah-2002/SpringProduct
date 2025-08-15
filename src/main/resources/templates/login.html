@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout :: content=~{::content}, title=~{::title}}">
+<head><title>Connexion</title></head>
+<body>
+<section th:fragment="content">
+  <form method="post" th:action="@{/login}" class="card p-3 shadow-sm mx-auto" style="max-width:400px">
+    <h5 class="mb-3">Connexion</h5>
+    <input class="form-control mb-2" name="username" placeholder="Utilisateur">
+    <input class="form-control mb-3" name="password" type="password" placeholder="Mot de passe">
+    <button class="btn btn-primary w-100" type="submit">Se connecter</button>
+  </form>
+</section>
+</body>
+</html>
